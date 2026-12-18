@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Aditya Raj 👋
 
-<!--
-**adirajarvis-dev/adirajarvis-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI/ML Developer at **HawkVision India**, based in New Delhi. I build intelligent systems — from computer vision pipelines to practical ML tools.
 
-Here are some ideas to get you started:
+## 🔭 What I work on
+- Computer vision & image processing
+- Machine learning model development and evaluation
+- Python automation for AI workflows
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech stack
+Python · PyTorch · OpenCV · scikit-learn · NumPy · Pandas · FastAPI · Git
+
+## 📫 Reach me
+- GitHub: @adirajarvis-dev
+- Instagram: @adirajarvis
+
+> Quietly building something that matters.
